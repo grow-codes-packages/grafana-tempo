@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/grafana-tempo/compare/typescript-v0.2.0...typescript-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#24](https://github.com/grow-codes-packages/grafana-tempo/issues/24)) ([51c40b1](https://github.com/grow-codes-packages/grafana-tempo/commit/51c40b13f0332e351ed531fb7254049a2c07b715))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#22](https://github.com/grow-codes-packages/grafana-tempo/issues/22)) ([0ff7b1e](https://github.com/grow-codes-packages/grafana-tempo/commit/0ff7b1e5d0c49b6e6fe0483084d9894a7f6b43b4))
+
 ## [0.2.0](https://github.com/grow-codes-packages/grafana-tempo/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

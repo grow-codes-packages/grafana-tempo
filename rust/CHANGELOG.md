@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/grow-codes-packages/grafana-tempo/compare/rust-v0.2.0...rust-v0.2.1) (2026-12-06)
+
+
+### Dependencies
+
+* **rust:** Bump url from 2.5.8 to 2.5.9 in /rust in the rust group across 1 directory ([#21](https://github.com/grow-codes-packages/grafana-tempo/issues/21)) ([be212e0](https://github.com/grow-codes-packages/grafana-tempo/commit/be212e00a08a913ba3d19fe64d9641ac7287eec5))
+
 ## [0.2.0](https://github.com/grow-codes-packages/grafana-tempo/compare/rust-v0.1.1...rust-v0.2.0) (2026-11-20)
 
 
