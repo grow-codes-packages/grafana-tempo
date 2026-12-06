@@ -5,7 +5,7 @@ import { Metadata, credentials, type ChannelCredentials } from "@grpc/grpc-js";
 import { OTLPTraceExporter as OtlpGrpcExporter } from "@opentelemetry/exporter-trace-otlp-grpc";
 import { OTLPTraceExporter as OtlpProtoExporter } from "@opentelemetry/exporter-trace-otlp-proto";
 import { CompressionAlgorithm } from "@opentelemetry/otlp-exporter-base";
-import type { SpanExporter } from "@opentelemetry/sdk-trace-base";
+import type { SpanExporter } from "@opentelemetry/sdk-trace";
 import { ConfigError, type EnvMap, EnvReader, type TlsOptions } from "./core/index.js";
 import { TENANT_HEADER, TempoConfig, VENDOR_ENV, validateTenantId } from "./config.js";
 import {
